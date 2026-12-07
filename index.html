@@ -1,641 +1,153 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <title>Avadhut Magadum Portfolio</title>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    
-    <link href="https://fonts.googleapis.com/css?family=Poppins:100,200,300,400,500,600,700,800,900" rel="stylesheet">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Avadhut Magadum — Data Analyst portfolio showcasing SQL, Power BI, Python and business analytics projects.">
+  <meta name="theme-color" content="#0b1020">
+  <title>Avadhut Magadum | Data Analyst Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+  <div class="page-grid" aria-hidden="true"></div>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Avadhut Magadum home"><span class="brand-mark">A<span>.</span></span><span>AVADHUT<span class="brand-muted"> / PORTFOLIO</span></span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false"><i data-lucide="menu"></i></button>
+      <div class="nav-links" id="navLinks">
+        <a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#contact" class="nav-contact">Let's connect <i data-lucide="arrow-up-right"></i></a>
+      </div>
+    </nav>
+  </header>
 
-    <link rel="stylesheet" href="css/open-iconic-bootstrap.min.css">
-    <link rel="stylesheet" href="css/animate.css">
-    
-    <link rel="stylesheet" href="css/owl.carousel.min.css">
-    <link rel="stylesheet" href="css/owl.theme.default.min.css">
-    <link rel="stylesheet" href="css/magnific-popup.css">
-
-    <link rel="stylesheet" href="css/aos.css">
-
-    <link rel="stylesheet" href="css/ionicons.min.css">
-    
-    <link rel="stylesheet" href="css/flaticon.css">
-    <link rel="stylesheet" href="css/icomoon.css">
-    <link rel="stylesheet" href="css/style.css">
-
-
-
-<style>
-
-/*======================================
-//--//-->   ABOUT
-======================================*/
-
-.about-mf .box-shadow-full {
-  padding-top: 4rem;
-  padding-bottom: 4rem;
-}
-
-.about-mf .about-img {
-  margin-bottom: 2rem;
-}
-
-.about-mf .about-img img {
-  margin-left: 10px;
-}
-
-
-.skill-mf .progress {
-  /* background-color: #cde1f8; */
-  margin: .5rem 0 1.2rem 0;
-  border-radius: 0;
-  height: .7rem;
-}
-
-.skill-mf .progress .progress-bar {
-  height: .7rem;
-  background-color: #ffbd39;
-}
-
-
-/* Animation styles */
-#typing-animation {
-  position: relative;
-  font-size: 30px;
-  font-weight: bold;
-  color: rgb(255, 255, 255);
-  overflow: hidden;
-  white-space: nowrap;
-  animation: typing 3s steps(20, end) infinite;
-}
-
-#typing-animation:before {
-  content: "";
-  /* position: absolute; */
-  top: 0;
-  left: 0;
-  width: 0;
-  height: 100%;
-  background-color: #ccc;
-  animation: typing-cursor 0.5s ease-in-out infinite;
-}
-
-@keyframes typing {
-  from {
-    width: 0;
-  }
-  to {
-    width: 100%;
-  }
-}
-
-@keyframes typing-cursor {
-  from {
-    width: 5px;
-  }
-  to {
-    width: 0;
-  }
-}
-
-
-/* project image zoom effect */
-
-.zoom-effect {
-  overflow: hidden;
-  transition: transform 0.3s ease-out;
-}
-
-.zoom-effect:hover {
-  transform: scale(1.1);
-}
-
-
-</style>
-
-
-  </head>
-  <body data-spy="scroll" data-target=".site-navbar-target" data-offset="300">
-	  
-	  
-    <nav class="navbar navbar-expand-lg navbar-dark ftco_navbar ftco-navbar-light site-navbar-target" id="ftco-navbar">
-	    <div class="container">
-	      <a class="navbar-brand" href="index.html">Avadhut Magadum</a>
-	      <button class="navbar-toggler js-fh5co-nav-toggle fh5co-nav-toggle" type="button" data-toggle="collapse" data-target="#ftco-nav" aria-controls="ftco-nav" aria-expanded="false" aria-label="Toggle navigation">
-	        <span class="oi oi-menu"></span> Menu
-	      </button>
-
-	      <div class="collapse navbar-collapse" id="ftco-nav">
-	        <ul class="navbar-nav nav ml-auto">
-	          <li class="nav-item"><a href="#home-section" class="nav-link"><span>Home</span></a></li>
-	          <li class="nav-item"><a href="#about-section" class="nav-link"><span>About</span></a></li>
-	          <li class="nav-item"><a href="#resume-section" class="nav-link"><span>Resume</span></a></li>
-	          <li class="nav-item"><a href="#project-section" class="nav-link"><span>Projects</span></a></li>
-	          <li class="nav-item"><a href="#contact-section" class="nav-link"><span>Contact</span></a></li>
-	        </ul>
-	      </div>
-	    </div>
-	  </nav>
-	  <section id="home-section" class="hero">
-		  <div class="home-slider  owl-carousel">
-	       <div class="slider-item ">
-	      	<div class="overlay"></div>
-	         <div class="container">
-	          <div class="row d-md-flex no-gutters slider-text align-items-end justify-content-end" data-scrollax-parent="true">
-	          	<div class="one-third js-fullheight order-md-last img" style="background-image:url(about-me 1.png);">
-	          	 <div class="overlay"></div>
-	          	</div>
-		          <div class="one-forth d-flex  align-items-center ftco-animate" data-scrollax=" properties: { translateY: '70%' }">
-		          	<div class="text">
-		          		<span class="subheading">Hello!</span>
-			            <h1 class="mb-4 mt-3">I'm <span> Avadhut Magadum </span></h1>
-
-						<!-- Element to contain animated typing -->
-						<span id="typing-animation"></span>
-
-						<script>
-
-						// Initialize the typing animation
-						const typingAnimationElement = document.getElementById('typing-animation');
-
-						// Create an array of typing text
-						const typingTexts = [
-						'Business Analyst  ',
-						'Data Analyst  ',
-						];
-
-						// Create a function to display the typing animation for a given text
-						function playTypingAnimation(text) {
-						// Loop through each character and add it to the element
-						for (let i = 0; i < text.length; i++) {
-							setTimeout(() => {
-							typingAnimationElement.textContent += text[i];
-							}, i * 200); // Increase the delay to slow down the typing animation
-						}
-
-						// Once the animation is complete, reset the text and start over
-						setTimeout(() => {
-							typingAnimationElement.textContent = '';
-							playTypingAnimation(typingTexts[(typingTexts.indexOf(text) + 1) % typingTexts.length]);
-						}, text.length * 200);
-						}
-
-						// Start the typing animation loop
-						playTypingAnimation(typingTexts[0]);
-
-						</script>
-
-						<br>
-						<br>
-			            <h2>A Business Analyst</h2>
-						<!-- <h2 class="d-flex" style="margin-bottom: 0">With over 5 years of experience</h2> -->
-						<!-- <br> -->
-			            <p> <a href="https://www.linkedin.com/in/avadhut-magadum-334ba5289" class="btn btn-primary py-3 px-4">LinkedIn</a>
-							<a href="https://github.com/Avadhutanalyst" class="btn btn-white btn-outline-white py-3 px-4">My works</a></p>
-		            </div>
-		          </div>
-	        	</div>
-	        </div>
-	      </div>
-		</div>
-    </section>
-
-
-
-    <section class="ftco-about img ftco-section ftco-no-pb" id="about-section">
-    	<div class="container">
-			<div class="row">
-				<div class="row d-flex align-items-stretch">
-				<!-- <div class="row d-flex"> -->
-					<div class="col-md-6 col-lg-5 d-flex">
-						<div class="img-about img d-flex align-items-stretch">
-							<div class="overlay">
-								<div class="row">
-									<div class="col-sm-6 col-md-5">
-									  <div class="about-img">
-										<img src="images/about-me.png" class="img-fluid rounded b-shadow-a" alt="">
-									  </div>
-									</div>
-									<!-- Details next to profile image -->
-									<div class="col-sm-6 col-md-7">
-									  <div class="about-info">
-										<p><span class="title-s">Name: </span> <span>Avadhut Magadum</span></p>
-										<p><span class="title-s">Job Role: </span> <span>Data Specilist        Intern</span></p>
-										<p><span class="title-s">Experience: </span> <span>1+ Year</span></p>
-										<p><span class="title-s">Address: </span> <span>Pune, India</span></p>
-									  </div>
-									</div>
-								  </div>
-
-								<div class="skill-mf">
-									<p class="title-s">Skills</p>
-									<span>SQL</span> <span class="pull-right">80%</span>
-									<div class="progress">
-										<div class="progress-bar" role="progressbar" style="width: 805%;" aria-valuenow="80" aria-valuemin="0"
-											aria-valuemax="100"></div>
-									</div>
-									
-									<span>PYTHON</span> <span class="pull-right">75%</span>
-									<div class="progress">
-										<div class="progress-bar" role="progressbar" style="width: 75%" aria-valuenow="75" aria-valuemin="0"
-											aria-valuemax="100"></div>
-									</div>
-									
-									<span>Data Visualization</span> <span class="pull-right">75%</span>
-									<div class="progress">
-										<div class="progress-bar" role="progressbar" style="width: 75%" aria-valuenow="75" aria-valuemin="0"
-											aria-valuemax="100"></div>
-									</div>
-									
-									<span>Statistical Analysis</span> <span class="pull-right">80%</span>
-									<div class="progress">
-										<div class="progress-bar" role="progressbar" style="width: 80%" aria-valuenow="88" aria-valuemin="0"
-											aria-valuemax="100"></div>
-									</div>
-									
-									<!-- <span>Machine Learning</span> <span class="pull-right">70%</span>
-									<div class="progress">
-										<div class="progress-bar" role="progressbar" style="width: 70%" aria-valuenow="70" aria-valuemin="0"
-											aria-valuemax="100"></div>
-									</div> -->
-								</div>
-							</div>
-						</div>
-					</div>
-					
-					<div class="col-md-6 col-lg-7 pl-lg-5 pb-5">
-						<div class="row justify-content-start pb-3">
-							<div class="col-md-12 heading-section ftco-animate">
-								
-								<h1 class="big">About</h1>
-								<h2 class="mb-4">About Me</h2>
-								
-								<p>Analyst with a strong foundation in data science, analytics, and statistical analysis, backed by an MBA in Business
-Analytics and a B.Sc. in Statistics. Hands-on experience in data extraction, validation, enrichment, SQL-based
-analysis, Excel automation, dashboarding, and business reporting. Proven ability to work with cross-functional
-stakeholders, improve data quality, and translate analytical insights into business decisions. Actively seeking an
-Analyst role</p>
-								<ul class="about-info mt-4 px-md-0 px-2">
-									<li class="d-flex"><span>Profile:</span> <span> Business Analytics &amp; Insights</span></li>
-									<!-- <li class="d-flex"><span>Domain:</span> <span>Retail, Ecommerce, BFSI &amp; Digital Marketing</span></li> -->
-									<li class="d-flex"><span>Education:</span> <span>Master of Business Administration</span></li>
-									<li class="d-flex"><span>Language:</span> <span>English, Hindi, Marathi</span></li>
-									<li class="d-flex"><span>BI Tools:</span> <span>Microsoft Power BI &amp; Tableau</span></li>
-									<li class="d-flex"><span>Other Skills:</span> <span>Advanced Excel, JIRA, SQL, Python, R Programming &amp; SDLC</span></li>
-									<li class="d-flex"><span>Soft Skills:</span> <span> Stakeholder Management, Analytical Thinking, Problem Solving</span></li>
-									<li class="d-flex"><span>Interest:</span> <span>Traveling, Travel Photography</span></li>
-									
-								</ul>
-							</div>
-						</div>
-
-
-						<div class="counter-wrap ftco-animate d-flex mt-md-3">
-							<div class="text">
-								<p class="mb-4">
-									<span class="number" data-number="5">0</span> <span>+</span>
-									<span>&nbsp; Projects completed</span>
-								</p>
-								<p><a href= "https://www.linkedin.com/in/avadhut-magadum-334ba5289" class="btn btn-primary py-3 px-3">LinkedIn</a></p>
-							</div>
-						</div>
-					</div>
-				</div>
-			</div>
-		</div>
-    </section>
-
-
-
-	
-    <section class="ftco-section ftco-no-pb" id="resume-section">
-    	<div class="container">
-    		<div class="row justify-content-center pb-5">
-          <div class="col-md-10 heading-section text-center ftco-animate">
-          	<h1 class="big big-2">Resume</h1>
-            <h2 class="mb-4">Resume</h2>
-            <p>Aspiring Business Analyst with 1+ Year hands-on experience in data analysis, dashboard development, and stakeholder collaboration. Skilled in SQL, Excel, Power BI, and Python, with a strong foundation in statistics and business analytics. Proven ability to translate business requirements into data-driven insights that support strategic decision-making.          </div>
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="status-dot"></span> OPEN TO DATA ANALYST OPPORTUNITIES <span class="eyebrow-line"></span></div>
+        <p class="hero-kicker">Hello, I'm</p>
+        <h1>Avadhut<br><span class="gradient-text">Magadum.</span></h1>
+        
+        <div class="role-line"><span class="role-prefix">I work with</span> <span id="rotatingRole">SQL &amp; Power BI</span><span class="cursor">_</span></div>
+        <p class="hero-description">MBA in Business Analytics with a Statistics foundation. I turn raw data into clear insights, reliable reports and practical business decisions.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore my work <i data-lucide="arrow-up-right"></i></a>
+          <a class="button button-ghost" href="https://www.linkedin.com/in/avadhut-magadum-334ba5289" target="_blank" rel="noopener">Connect on LinkedIn <i data-lucide="linkedin"></i></a>
         </div>
-
-		<div class="row">
-			<h1 class="big-4">Experience</h1>
-			<div class="underline"></div>
-		</div>
-		<br>
-		
-		<div class="row">
-				<div class="col-md-6">
-					<div class="resume-wrap ftco-animate">
-						<span class="date">Aug 2025 – Mar 2026</span>
-						<h2>Data Specialist Intern</h2>
-						<span class="position">TrueLoyal (formerly Zinrelo)</span>
-						<p class="mt-4">Worked as a Data Specialist Intern at TrueLoyal (formerly Zinrelo), a Pune-based company building customer loyalty and CRM platforms. Contributed to data operations that power data-driven marketing and customer retention strategies.                                                                                                                          
-						<ul>
-								<li>Performed data enrichment, validation, and cleansing to improve accuracy and completeness of large client datasets.</li>
-								<li>Executed SQL queries and Excel formulas to automate repetitive validation workflows and enforce data quality standards.</li>
-								<li>Analyzed customer loyalty and CRM data to surface insights supporting data-driven marketing decisions.</li>
-								<li>Collaborated with cross-functional teams to maintain data integrity across digital engagement platforms.</li>
-							</ul>
-						</p>
-					</div>
-
-				</div>
-
-				<div class="col-md-6">
-					<div class="resume-wrap ftco-animate">
-						<span class="date">Nov 2024 - Jan 2025</span>
-						<h2>Business Analyst Intren</h2>
-						<span class="position"> Maxgen Technologies</span>
-						<p class="mt-4"> Interned as a Business Analyst at Maxgen Technologies, an IT services firm emphasizing real-world skill development and industry-oriented projects. Focused on improving data quality and operational efficiency.
-							<ul>
-								<li> Conducted user research and requirements gathering through workshops, interviews, and document analysis to define business needs
-.</li>
-								<li> Designed 3+ Power BI dashboards for operations and marketing teams, reducing reporting time by 40%
-									
-									</li>
-                                 <li>Used SQL and Advanced Excel to extract and analyze datasets, contributing to a 15% improvement in campaign RO.</li>
-								 <li>Documented workflows and process gaps to help teams align on data analytics and software development goals.</li>
-								<!-- <li>Performed migration and enhancements for merchandising dashboard, involved data integration and its feature improvement.</li> -->
-							</ul>
-						</p>
-					</div>
- 
-
-				</div>
-			</div>
-
-		<br>
-		<br>
-
-		<div class="row">
-			<h1 class="big-4">Education</h1>
-			<div class="underline"></div>
-		</div>
-		<br>
-		
-			<div class="row">
-    			<div class="col-md-6">
-    				<div class="resume-wrap ftco-animate">
-    					<span class="date">2023-2025</span>
-    					<h2>MBA (Business Analytics)</h2>
-    					<span class="position">Savitribai Phule Pune University</span>
-    					<p class="mt-4">Grade: First class distinction.</p>
-    				</div>
-    			</div>
-
-    			<div class="col-md-6">
-    				<div class="resume-wrap ftco-animate">
-    					<span class="date">2020-2023</span>
-    					<h2>B.Sc (statistics) </h2>
-    					<span class="position">Shivaji University, Kolhapur</span>
-    					<p class="mt-4">Grade: First class distinction.</p>
-    				</div>
-				</div>
-    		</div>
-
-    		<div class="row justify-content-center mt-5">
-    			<div class="col-md-6 text-center ftco-animate">
-    				<p><a href="#" class="btn btn-primary py-4 px-5">Download CV</a></p>
-    			</div>
-    		</div>
-    	</div>
+        <div class="hero-meta"><span><i data-lucide="map-pin"></i> Pune, India</span><span><i data-lucide="graduation-cap"></i> MBA, Business Analytics</span></div>
+      </div>
+      <div class="hero-visual">
+        <div class="visual-orbit orbit-one"></div><div class="visual-orbit orbit-two"></div>
+        <div class="visual-card">
+          <div class="visual-top"><span class="mono-label">ANALYTICS / 001</span><span class="live-indicator">● LIVE THINKING</span></div>
+          <div class="visual-chart">
+            <div class="chart-label">From data to decisions</div>
+            <div class="chart-bars"><span style="--h:35%"></span><span style="--h:52%"></span><span style="--h:43%"></span><span style="--h:72%"></span><span style="--h:61%"></span><span style="--h:88%"></span><span style="--h:76%"></span><span style="--h:100%"></span></div>
+            <div class="chart-axis"><span>RAW DATA</span><span>INSIGHT</span><span>ACTION</span></div>
+          </div>
+          <div class="code-lines"><p><span class="code-purple">SELECT</span> insight, impact</p><p><span class="code-purple">FROM</span> business_data</p><p><span class="code-purple">WHERE</span> value <span class="code-green">IS NOT NULL</span>;</p></div>
+          <div class="visual-footer"><span>SQL · POWER BI · PYTHON</span><i data-lucide="activity"></i></div>
+        </div>
+        <div class="floating-chip chip-sql"><i data-lucide="database"></i> SQL</div>
+        <div class="floating-chip chip-bi"><i data-lucide="chart-no-axes-combined"></i> POWER BI</div>
+        <div class="floating-chip chip-python"><i data-lucide="code-2"></i> PYTHON</div>
+      </div>
+      <div class="scroll-cue"><span></span> SCROLL TO EXPLORE</div>
     </section>
 
-   
+    <section class="metrics container" aria-label="Selected work highlights">
+      <div class="metric"><strong>400K<span>+</span></strong><small>Transactions analysed</small></div>
+      <div class="metric"><strong>50K<span>+</span></strong><small>Records reconciled</small></div>
+      <div class="metric"><strong>60<span>%</span></strong><small>Faster reconciliation</small></div>
+      <div class="metric"><strong>4</strong><small>Power BI dashboards</small></div>
+    </section>
 
-    <section class="ftco-section" id="project-section">
+    <section class="section container" id="about">
+      <div class="section-heading"><p class="section-index">01 / ABOUT</p><h2>Curious about data.<br><span class="muted-heading">Focused on its impact.</span></h2></div>
+      <div class="about-grid">
+        <div class="about-main"><p class="lead">I’m a data analytics professional who enjoys finding the story behind numbers.</p><p>With an MBA in Business Analytics and a B.Sc. in Statistics, I bring together analytical thinking and business understanding. My hands-on work includes querying relational data, validating datasets, building dashboards and preparing reports that help teams monitor performance.</p><p>I’m currently looking for an Data Analyst or Business Analyst opportunity where I can contribute, keep learning and grow through real business problems.</p>
+          <div class="about-tags"><span>Data quality</span><span>Business reporting</span><span>Customer analytics</span><span>Decision support</span></div>
+        </div>
+        <aside class="profile-panel">
+          <div class="profile-initials">AM</div>
+          <div><span class="panel-label">CURRENT FOCUS</span><h3>Data Analyst</h3><p>SQL · Power BI · Python · Excel</p></div>
+          <div class="panel-divider"></div>
+          <div class="profile-detail"><span>EDUCATION</span><strong>MBA, Business Analytics</strong></div>
+          <div class="profile-detail"><span>LOCATION</span><strong>Pune, Maharashtra, India</strong></div>
+          <div class="profile-detail"><span>WORK STYLE</span><strong>Analytical · Curious · Collaborative</strong></div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="skills">
       <div class="container">
-        <div class="row justify-content-center mb-5 pb-5">
-          <div class="col-md-7 heading-section text-center ftco-animate">
-            <h1 class="big big-2">Projects</h1>
-            <h2 class="mb-4">Projects</h2>
-            <p>Below are the sample Data Analytics projects on SQL, Python, Power BI & ML.</p>
-          </div>
-        </div>
-        <div class="row d-flex">
-          <div class="col-md-4 d-flex ftco-animate">
-          	<div class="blog-entry justify-content-end">
-              <a href="https://github.com/Avadhutanalyst/E-commerce-Project--Using-SQL-Python-/blob/main/python%2Bsql_ecommerce.ipynb" class="block-20 zoom-effect" style="background-image: url('images/Ecommrecs.jpeg');">
-              </a>
-              <div class="text mt-3 float-right d-block">
-
-                <h3 class="heading"><a href="https://github.com/Avadhutanalyst/E-commerce-Project--Using-SQL-Python-/blob/main/python%2Bsql_ecommerce.ipynb">E-Commerce Customer and Sales Data Analysis</a></h3>
-                <p>E-commerce Data Analysis Project using SQL & Python: Conducted data extraction, transformation, and analysis to optimize inventory management, enhance customer retention, and improve sales insights..</p>
-              </div>
-            </div>
-          </div>
-          <div class="col-md-4 d-flex ftco-animate">
-          	<div class="blog-entry justify-content-end">
-              <a href="https://github.com/Avadhutanalyst/Python_Diwali_Sales_Analysis/blob/main/Diwali_Sales_Analysis.ipynb" class="block-20 zoom-effect" style="background-image: url('images/proj_2.jpg');">
-              </a>
-              <div class="text mt-3 float-right d-block">
-
-                <h3 class="heading"><a href="https://github.com/Avadhutanalyst/Python_Diwali_Sales_Analysis/blob/main/Diwali_Sales_Analysis.ipynb">Data Analysis using Python Project for Beginners</a></h3>
-                <p>Performed exploratory data analysis on diwali sales data using Python to improve the customer experience.</p>
-              </div>
-            </div>
-          </div>
-          <div class="col-md-4 d-flex ftco-animate">
-          	<div class="blog-entry">
-              <a href="https://github.com/Avadhutanalyst/AtliQ-Hospitality-Analysis/blob/main/1736604302273.jpeg" class="block-20 zoom-effect" style="background-image: url('images/AtliQ\ project.jpeg');">
-              </a>
-              <div class="text mt-3 float-right d-block">
-
-                <h3 class="heading"><a href="https://github.com/Avadhutanalyst/AtliQ-Hospitality-Analysis/blob/main/1736604302273.jpeg">Power BI Sales dashboard </a></h3>
-                <p>The Challenge was all about creating a dashboard for the Revenue Management team of Atliq Grand hotel chain, which can provide key insights on Revenue trend.</p>
-               
-              </div>
-            </div>
-          </div>
-        </div>
-	<br>
-		<!-- added justify-content-center to center align the last two projects -->
-		<div class="row d-flex justify-content-center">  
-			<div class="col-md-4 d-flex ftco-animate">
-				<div class="blog-entry justify-content-end">
-				<a href="https://github.com/Avadhutanalyst/MySQL_Data-Cleaning-EDA" class="block-20 zoom-effect" style="background-image: url('images/Layoff.png');">
-				</a>
-				<div class="text mt-3 float-right d-block">
-  
-				  <h3 class="heading"><a href="https://github.com/Avadhutanalyst/MySQL_Data-Cleaning-EDA">Data Cleaning and EDA in SQL</a></h3>
-				  <p>Data Cleaning in MySQL: Performed extensive data preprocessing, handling missing values, removing duplicates, standardizing formats, and ensuring data consistency.</p>
-				</div>
-			  </div>
-			</div>
-			<div class="col-md-4 d-flex ftco-animate">
-				<div class="blog-entry justify-content-end">
-				<a href="https://github.com/Avadhutanalyst/Customer_Segmentation/blob/main/Customer_Segmentation-final.ipynb" class="block-20 zoom-effect" style="background-image: url('images/proj_5.jpg');">
-				</a>
-				<div class="text mt-3 float-right d-block">
-  
-				  <h3 class="heading"><a href="https://github.com/Avadhutanalyst/Customer_Segmentation/blob/main/Customer_Segmentation-final.ipynb">Customer Segmentation using clustering model</a></h3>
-				  <p>Developed a ML model to give various recommendations of financial products &amp; services on target customer groups.</p>
-				</div>
-			  </div>
-			</div>
-		 </div>
-	  </div>
-    </section>
-
-	<section class="ftco-section ftco-no-pt ftco-no-pb ftco-counter img" id="section-counter">
-      <div class="container">
-		<div class="row d-md-flex align-items-center">
-          <div class="col-md d-flex justify-content-center counter-wrap ftco-animate">
-            <div class="block-18">
-              <div class="text">
-                <strong class="number" data-number="6">0</strong>
-                <span>Projects</span>
-              </div>
-            </div>
-          </div>
-          <!-- <div class="col-md d-flex justify-content-center counter-wrap ftco-animate">
-            <div class="block-18">
-              <div class="text">
-                <strong class="number" data-number="30">0</strong>
-                <span>Projects</span>
-              </div>
-            </div>
-          </div> -->
-          <!-- <div class="col-md d-flex justify-content-center counter-wrap ftco-animate">
-            <div class="block-18">
-              <div class="text">
-                <strong class="number" data-number="1000">0</strong>
-                <span>Mentored Students</span>
-              </div>
-            </div>
-          </div> -->
-          <div class="col-md d-flex justify-content-center counter-wrap ftco-animate">
-            <div class="block-18">
-              <div class="text">
-                <strong class="number" data-number="500">0</strong>
-                <span>Cups of coffee</span>
-              </div>
-            </div>
-          </div>
+        <div class="section-heading"><p class="section-index">02 / TOOLKIT</p><h2>Tools I use to<br><span class="muted-heading">make data useful.</span></h2></div>
+        <div class="skills-grid">
+          <article class="skill-card"><div class="skill-icon"><i data-lucide="database"></i></div><h3>Query &amp; manage</h3><p>Extracting, joining, validating and organising structured data.</p><div class="skill-pills"><span>MySQL</span><span>SQL Joins</span><span>CTEs</span><span>Window Functions</span></div></article>
+          <article class="skill-card"><div class="skill-icon"><i data-lucide="chart-no-axes-combined"></i></div><h3>Visualise &amp; report</h3><p>Building dashboards and translating KPIs into clear reporting.</p><div class="skill-pills"><span>Power BI</span><span>DAX</span><span>Power Query</span><span>Tableau</span></div></article>
+          <article class="skill-card"><div class="skill-icon"><i data-lucide="code-2"></i></div><h3>Analyse &amp; automate</h3><p>Cleaning data, exploring patterns and streamlining repeatable tasks.</p><div class="skill-pills"><span>Python</span><span>Pandas</span><span>NumPy</span><span>EDA</span></div></article>
+          <article class="skill-card"><div class="skill-icon"><i data-lucide="file-spreadsheet"></i></div><h3>Business essentials</h3><p>Supporting accurate reporting and effective cross-team delivery.</p><div class="skill-pills"><span>Advanced Excel</span><span>Pivot Tables</span><span>Data Validation</span><span>KPI Reporting</span></div></article>
         </div>
       </div>
-	
-	  <div class="ftco-section ftco-hireme img margin-top" style="background-image: url(images/bg_1.jpg)">
-			<!-- <div class="container"> -->
-				<div class="row justify-content-center">
-					<div class="col-md-7 ftco-animate text-center">
-						<h2>More projects on<span> Github  </span> </h2>
-						<div class="heading"> <h4> I love to solve business problems &amp; uncover hidden data stories </h4>
-						<br>
-						<p><a href="https://github.com/Avadhutanalyst" class="btn btn-primary py-3 px-5">GitHub</a></p>
-						</div>
-					</div>
-				</div>
-			<!-- </div> -->
-		</div>
-	</section>
+    </section>
 
+    <section class="section container" id="experience">
+      <div class="section-heading"><p class="section-index">03 / JOURNEY</p><h2>Experience </h2></div>
+      <div class="timeline">
+        <div class="timeline-item"><div class="timeline-date">APR 2026 — SEP 2026</div><div class="timeline-content"><span class="timeline-type">PROFESSIONAL EXPERIENCE</span><h3>Data Analyst </h3><h4>TrueLoyal (formerly Zinrelo) · Remote </h4><ul><li>Cleaned, validated, and analysed customer and transaction datasets to improve data accuracy and reporting reliability.</li><li>Cleaned and validated datasets to support accurate reporting and business analysis.</li><li>Maintained 4 Power BI dashboards tracking customer enrollment, points redemption, loyalty tier progression, and campaign performance.</li><li>Analysed customer engagement and redemption trends to identify patterns and support data-driven business decisions.</li></ul><div class="timeline-tags"><span>SQL</span><span>Power BI</span><span>Excel</span><span>Data quality</span></div></div></div>
+                <div class="timeline-item"><div class="timeline-date">SEP 2025 — MAR 2026</div><div class="timeline-content"><span class="timeline-type">PROFESSIONAL EXPERIENCE</span><h3>Data Specialist Intern</h3><h4> Zinrelo · Pune, India</h4><ul><li>Used SQL across relational tables to extract and reconcile member, transaction and points-redemption data spanning 50,000+ records.</li><li>Cleaned and validated datasets to support accurate reporting and business analysis.</li><li>Analysed member engagement and redemption trends across loyalty tiers.</li><li>Prepared Power BI and Excel reports to help stakeholders monitor key performance metrics.</li></ul><div class="timeline-tags"><span>SQL</span><span>Power BI</span><span>Excel</span><span>Data quality</span></div></div></div>
 
+      </div>
+    </section>
+    <section class="section container" id="Education">
+      <div class="section-heading"><p class="section-index">04 / JOURNEY</p><h2>Education </h2></div>
+      <div class="timeline">
 
-    <section class="ftco-section contact-section ftco-no-pb" id="contact-section">
+        <div class="timeline-item"><div class="timeline-date">AUG 2023 — JUL 2025</div><div class="timeline-content"><span class="timeline-type">EDUCATION</span><h3>MBA, Business Analytics</h3><h4>Modern Institute of Business Management · Pune</h4><p>CGPA: 7.81 / 10 · First Class with Distinction</p><div class="timeline-tags"><span>Business Analytics</span><span>Data Visualisation</span><span>DBMS</span></div></div></div>
+        <div class="timeline-item"><div class="timeline-date">JUN 2020 — JUL 2023</div><div class="timeline-content"><span class="timeline-type">EDUCATION</span><h3>B.Sc., Statistics</h3><h4>The New College · Kolhapur</h4><p>CGPA: 8.88 / 10 · Outstanding</p><div class="timeline-tags"><span>Statistics</span><span>Probability</span><span>Analytical methods</span></div></div></div>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="projects">
       <div class="container">
-      	<div class="row justify-content-center mb-5 pb-3">
-          <div class="col-md-7 heading-section text-center ftco-animate">
-            <h1 class="big big-2">Contact</h1>
-            <h2 class="mb-4">Contact Me</h2>
-            <p>Below are the details to reach out to me!</p>
-          </div>
+        <div class="section-heading section-heading-row"><div><p class="section-index">05 / SELECTED WORK</p><h2>Projects built around<br><span class="muted-heading">real questions.</span></h2></div><a class="text-link" href="https://github.com/Avadhutanalyst" target="_blank" rel="noopener">View all on GitHub <i data-lucide="arrow-up-right"></i></a></div>
+        <div class="projects-grid">
+          <article class="project-card project-featured"><div class="project-visual visual-ecommerce"><span class="project-number">01</span><i data-lucide="shopping-cart"></i><div class="visual-caption">CUSTOMER + SALES ANALYTICS</div></div><div class="project-body"><div class="project-meta"><span>SQL / PYTHON</span><span>01 — 05</span></div><h3>E-commerce Customer &amp; Sales Analysis</h3><p>Explored e-commerce sales and customer data to uncover trends and support business decisions around sales performance and customer behaviour.</p><a href="https://github.com/Avadhutanalyst/E-commerce-Project--Using-SQL-Python-/blob/main/python%2Bsql_ecommerce.ipynb" target="_blank" rel="noopener" class="project-link">View project <i data-lucide="arrow-up-right"></i></a></div></article>
+          <article class="project-card"><div class="project-visual visual-diwali"><span class="project-number">02</span><i data-lucide="users"></i><div class="visual-caption">CUSTOMER BEHAVIOUR</div></div><div class="project-body"><div class="project-meta"><span>PYTHON / PANDAS</span><span>02 — 05</span></div><h3>Diwali Sales Analysis</h3><p>Performed exploratory analysis to identify customer purchase patterns and useful sales insights.</p><a href="https://github.com/Avadhutanalyst/Python_Diwali_Sales_Analysis/blob/main/Diwali_Sales_Analysis.ipynb" target="_blank" rel="noopener" class="project-link">View project <i data-lucide="arrow-up-right"></i></a></div></article>
+          <article class="project-card"><div class="project-visual visual-hospitality"><span class="project-number">03</span><i data-lucide="hotel"></i><div class="visual-caption">HOSPITALITY PERFORMANCE</div></div><div class="project-body"><div class="project-meta"><span>POWER BI</span><span>03 — 05</span></div><h3>AtliQ Hospitality Analysis</h3><p>Built a dashboard-focused analysis of hospitality performance metrics to support operational insights.</p><a href="https://github.com/Avadhutanalyst/AtliQ-Hospitality-Analysis" target="_blank" rel="noopener" class="project-link">View project <i data-lucide="arrow-up-right"></i></a></div></article>
+          <article class="project-card"><div class="project-visual visual-cleaning"><span class="project-number">04</span><i data-lucide="filter"></i><div class="visual-caption">DATA QUALITY</div></div><div class="project-body"><div class="project-meta"><span>MYSQL</span><span>04 — 05</span></div><h3>Data Cleaning &amp; EDA in SQL</h3><p>Worked through data preparation steps including handling missing values, duplicates and inconsistent formats.</p><a href="https://github.com/Avadhutanalyst/MySQL_Data-Cleaning-EDA" target="_blank" rel="noopener" class="project-link">View project <i data-lucide="arrow-up-right"></i></a></div></article>
+          <article class="project-card"><div class="project-visual visual-segmentation"><span class="project-number">05</span><i data-lucide="users-round"></i><div class="visual-caption">CUSTOMER SEGMENTATION</div></div><div class="project-body"><div class="project-meta"><span>PYTHON / CLUSTERING</span><span>05 — 05</span></div><h3>Customer Segmentation</h3><p>Applied customer segmentation techniques to explore behavioural groups and support targeted analysis.</p><a href="https://github.com/Avadhutanalyst/Customer_Segmentation/blob/main/Customer_Segmentation-final.ipynb" target="_blank" rel="noopener" class="project-link">View project <i data-lucide="arrow-up-right"></i></a></div></article>
         </div>
+      </div>
+    </section>
 
-        <div class="row d-flex contact-info mb-5">
-          <div class="col-md-6 col-lg-3 d-flex ftco-animate">
-          	<div class="align-self-stretch box p-4 text-center">
-          		<div class="icon d-flex align-items-center justify-content-center">
-          			<span class="icon-map-signs"></span>
-          		</div>
-          		<h3 class="mb-4">Address</h3>
-	            <p>Pune, India</p>
-	          </div>
-          </div>
-          <div class="col-md-6 col-lg-3 d-flex ftco-animate">
-          	<div class="align-self-stretch box p-4 text-center">
-          		<div class="icon d-flex align-items-center justify-content-center">
-          			<span class="icon-phone2"></span>
-          		</div>
-          		<h3 class="mb-4">Contact Number</h3>
-	            <p><a href="tel://8767478007">+91 8767478007</a></p>
-	          </div>
-          </div>
-          <div class="col-md-6 col-lg-3 d-flex ftco-animate">
-          	<div class="align-self-stretch box p-4 text-center">
-          		<div class="icon d-flex align-items-center justify-content-center">
-          			<span class="icon-paper-plane"></span>
-          		</div>
-          		<h3 class="mb-4">Email Address</h3>
-	            <p><a href="mailto:avadhutdhutmagadum8767@gmail.com">avadhutdhutmagadum8767@gmail.com</a></p>
-	          </div>
-          </div>
-          <div class="col-md-6 col-lg-3 d-flex ftco-animate">
-          	<div class="align-self-stretch box p-4 text-center">
-          		<div class="icon d-flex align-items-center justify-content-center">
-          			<span class="icon-globe"></span>
-          		</div>
-          		<h3 class="mb-4">Download Resume</h3>
-	            <p><a href="https://drive.google.com/file/d/1l7EW5mppTyt56LW8LeIwyegouxmKK4cz/view?usp=sharing">resumelink</a></p>
-	          </div>
-          </div>
+    <section class="section container" id="contact">
+      <div class="contact-panel"><div><p class="section-index">06 / CONTACT</p><h2>Have a data challenge<br>or an opportunity?</h2><p class="contact-copy">I’d be glad to connect and discuss how I can contribute to your team.</p><a class="button button-primary" href="mailto:avadhutmagadum8767@gmail.com">Say hello <i data-lucide="send"></i></a></div><div class="contact-links">
+        <a class="button button-primary" href="https://docs.google.com/forms/d/e/1FAIpQLSdHUKOijQYF2m_n9wWvitVVb4tEdm2MOa0OhILcKQhL1EFhbg/viewform?usp=header">Send Message <i data-lucide="send"></i></a></div><div class="contact-links">
 
-		  <div class="container">
-			<br>
-			<br>
-			<div class="row justify-content-center">
-				<div class="col-md-7 ftco-animate text-center">
-					<h2>Have a<span> Question?  </span> <a href="https://forms.gle/zAx8LRJynQ1oqMcf8" class="btn btn-primary py-3 px-5">Click Here</a> </h2>
-				</div>
-			</div>
-				<br>
-					<ul class="ftco-footer-social list-unstyled d-flex justify-content-center align-items-center mb-0">
-					  <li class="ftco-animate normal-txt">Find me on  </li>
-					  <!-- <li class="ftco-animate"><a href="https://www.youtube.com/@RishabhMishraOfficial"><span class="icon-youtube"></span></a></li> -->
-					  <li class="ftco-animate"><a href="https://www.linkedin.com/in/avadhut-magadum-334ba5289"><span class="icon-linkedin"></span></a></li>  
-					  <!-- <li class="ftco-animate"><a href="https://twitter.com/rishabhnmishra"><span class="icon-twitter"></span></a></li> -->
-					  <li class="ftco-animate"><a href="https://facebook.com/avadhut magadum"><span class="icon-facebook"></span></a></li>
-				      <li class="ftco-animate"><a href="https://www.instagram.com/avdhesh_m05/"><span class="icon-instagram"></span></a></li>
-					</ul>
-				<br>
-		   </div>
-   </div>
- </section>
+        </div><a href="mailto:avadhutmagadum8767@gmail.com"><i data-lucide="mail"></i><span>EMAIL</span><strong>avadhutmagadum8767@gmail.com</strong><i data-lucide="arrow-up-right"></i></a>
+        <a href="https://www.linkedin.com/in/avadhut-magadum/" class="social-link" target="_blank">
+    <div>
+        <span class="social-label">LINKEDIN</span>
+        <h3>Connect professionally</h3>
+    </div>
+    <i data-lucide="arrow-right"></i>
+</a>
 
-
- 
-	
-    <footer class="ftco-footer ftco-section">
-		<div class="container">
-		  <div class="row">
-			<div class="col-md-12 text-center">
+<a href="https://github.com/Avadhutanalyst" class="social-link" target="_blank">
+    <div>
+        <span class="social-label">GITHUB</span>
+        <h3>Explore my repositories</h3>
+    </div>
+    <i data-lucide="arrow-right"></i>
+</a>
+    </section>
+  </main>
+  <footer class="footer container"><a class="brand" href="#home"><span class="brand-mark">A<span>.</span></span><span>AVADHUT<span class="brand-muted"> / PORTFOLIO</span></span></a><p>Designed to make the work speak. <span id="year"></span> © Avadhut Magadum</p><a href="#home" class="back-top">BACK TO TOP ↑</a></footer>
+  <script src="script.js"></script>
   
-			  <p><!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
-	Copyright &copy;<script>document.write(new Date().getFullYear());</script> All rights reserved | This template is made with <i class="icon-heart color-danger" aria-hidden="true"></i> by <a href="https://colorlib.com" target="_blank">Colorlib</a>
-	<!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. --></p>
-			</div>
-		  </div>
-		</div>
-	  </footer>
-
-
-  <!-- loader -->
-  <div id="ftco-loader" class="show fullscreen"><svg class="circular" width="48px" height="48px"><circle class="path-bg" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke="#eeeeee"/><circle class="path" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke-miterlimit="10" stroke="#F96D00"/></svg></div>
-
-
-  <script src="js/jquery.min.js"></script>
-  <script src="js/jquery-migrate-3.0.1.min.js"></script>
-  <script src="js/popper.min.js"></script>
-  <script src="js/bootstrap.min.js"></script>
-  <script src="js/jquery.easing.1.3.js"></script>
-  <script src="js/jquery.waypoints.min.js"></script>
-  <script src="js/jquery.stellar.min.js"></script>
-  <script src="js/owl.carousel.min.js"></script>
-  <script src="js/jquery.magnific-popup.min.js"></script>
-  <script src="js/aos.js"></script>
-  <script src="js/jquery.animateNumber.min.js"></script>
-  <script src="js/scrollax.min.js"></script>
-  
-  <script src="js/main.js"></script>
-    
-  </body>
+</body>
 </html>
